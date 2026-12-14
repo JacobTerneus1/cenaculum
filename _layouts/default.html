@@ -43,6 +43,17 @@
 
     <main>{{ content }}</main>
 
+    {% if page.show_subscribe %}
+    <section class="section section--soft subscribe-section">
+      <div class="container">
+        <h2>Audi plura / Subscribe to Our Email List for Updates</h2>
+        <div class="subscribe-form">
+          <script async src="https://eomail5.com/form/061fbde4-f810-11f1-8942-0d538cdee1da.js" data-form="061fbde4-f810-11f1-8942-0d538cdee1da"></script>
+        </div>
+      </div>
+    </section>
+    {% endif %}
+
     <footer class="site-footer">
       <div class="container footer__grid">
         <p class="muted">&copy; Familia Sancti Hieronimi 2026</p>

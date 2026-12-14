@@ -487,6 +487,22 @@ h3 {
   color: var(--muted);
 }
 
+/* ---------- Email subscription ---------- */
+
+.subscribe-section {
+  text-align: center;
+}
+
+.subscribe-section h2 {
+  max-width: 900px;
+  margin-inline: auto;
+}
+
+.subscribe-form {
+  max-width: 720px;
+  margin: 28px auto 0;
+}
+
 /* ---------- Footer ---------- */
 
 .site-footer {
