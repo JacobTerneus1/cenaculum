@@ -378,6 +378,17 @@ h3 {
   object-position: center 28%;
 }
 
+.photo-story--past-groups {
+  grid-template-columns: repeat(2, 1fr);
+  align-items: center;
+  margin-top: 18px;
+  margin-bottom: 0;
+}
+
+.photo-story.photo-story--past-groups img {
+  height: auto;
+}
+
 .location-photos {
   display: grid;
   gap: 18px;
@@ -408,8 +419,23 @@ h3 {
   box-shadow: 0 14px 36px rgba(54, 37, 24, 0.13);
 }
 
-.family-hero__photo {
+.family-hero__photos {
+  position: relative;
+  min-height: 500px;
+}
+
+.family-hero__photo--group {
+  width: 92%;
   height: clamp(360px, 34vw, 440px);
+}
+
+.family-hero__photo--suitbert {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  width: 58%;
+  height: auto;
+  border: 6px solid var(--card);
 }
 
 .family-photo-pair {
@@ -577,7 +603,7 @@ h3 {
     grid-template-columns: 1fr;
   }
 
-  .family-hero__photo,
+  .family-hero__photo--group,
   .family-history-photo,
   .family-wide-photo {
     height: 420px;
@@ -684,10 +710,14 @@ h3 {
   }
 
   .family-photo-pair img,
-  .family-hero__photo,
+  .family-hero__photo--group,
   .family-history-photo,
   .family-wide-photo {
     height: 280px;
+  }
+
+  .family-hero__photos {
+    min-height: 350px;
   }
 
   .card-grid {
