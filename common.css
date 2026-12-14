@@ -524,6 +524,10 @@ h3 {
   margin-inline: auto;
 }
 
+.subscribe-section .lede {
+  margin-inline: auto;
+}
+
 .subscribe-form {
   max-width: 720px;
   margin: 28px auto 0;

@@ -44,10 +44,16 @@
     <main>{{ content }}</main>
 
     {% if page.show_subscribe %}
-    <section class="section section--soft subscribe-section">
+    <section id="subscribe" class="section section--soft subscribe-section">
       <div class="container">
-        <h2 data-lang="eng">Subscribe to Our Email List for Updates</h2>
-        <h2 data-lang="lat" hidden>Nuntios nostros per epistulas electronicas accipe</h2>
+        <div data-lang="eng">
+          <h2>Subscribe</h2>
+          <p class="lede">Subscribe to our Email List for Updates</p>
+        </div>
+        <div data-lang="lat" hidden>
+          <h2>Nomen da</h2>
+          <p class="lede">Nuntios nostros per epistulas electronicas accipe</p>
+        </div>
         <div class="subscribe-form">
           <script async src="https://eomail5.com/form/061fbde4-f810-11f1-8942-0d538cdee1da.js" data-form="061fbde4-f810-11f1-8942-0d538cdee1da"></script>
         </div>
