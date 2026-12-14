@@ -15,6 +15,7 @@
     <header class="site-header">
       <div class="container nav">
         <a class="logo" href="{{ '/' | relative_url }}">CENACULUM</a>
+        {% unless page.hide_language_toggle %}
         <nav
           class="nav__links"
           aria-label="{% if page.latin_only %}Lingua{% else %}Primary{% endif %}"
@@ -38,6 +39,7 @@
             >LAT</a
           >
         </nav>
+        {% endunless %}
       </div>
     </header>
 

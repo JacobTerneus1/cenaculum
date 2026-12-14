@@ -578,6 +578,24 @@ h3 {
   white-space: pre-wrap;
 }
 
+.announcement h2 {
+  margin-top: 44px;
+  font-size: clamp(1.7rem, 4vw, 2.4rem);
+}
+
+.announcement li + li {
+  margin-top: 8px;
+}
+
+.announcement__closing {
+  margin-top: 40px;
+}
+
+.contact-note {
+  margin: 24px 0 0;
+  max-width: 800px;
+}
+
 /* ---------- Responsive ---------- */
 
 @media (max-width: 1050px) {
