@@ -357,8 +357,12 @@ h3 {
 }
 
 .photo-story--day {
-  margin-top: 52px;
-  margin-bottom: 0;
+  grid-template-columns: 1fr;
+  margin: 0;
+}
+
+.photo-story--day img {
+  height: 240px;
 }
 
 .photo-story--day img:nth-child(2) {
@@ -459,6 +463,13 @@ h3 {
 }
 
 /* ---------- Schedule ---------- */
+
+.schedule-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 3fr) minmax(280px, 2fr);
+  align-items: start;
+  gap: clamp(24px, 4vw, 44px);
+}
 
 .schedule {
   display: grid;
@@ -657,6 +668,19 @@ h3 {
     grid-template-columns: 112px 1fr;
     gap: 10px;
     padding: 9px 12px;
+  }
+
+  .schedule-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .photo-story--day {
+    grid-template-columns: repeat(3, 1fr);
+    margin-top: 52px;
+  }
+
+  .photo-story--day img {
+    height: 300px;
   }
 }
 
