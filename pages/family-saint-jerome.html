@@ -25,6 +25,14 @@ show_subscribe: true
       <img
         class="family-hero__photo family-hero__photo--group"
         src="{{ '/assets/images/family/community-group.webp' | relative_url }}"
+        srcset="
+          {{ '/assets/images/family/community-group-640.webp' | relative_url }} 640w,
+          {{ '/assets/images/family/community-group-960.webp' | relative_url }} 960w,
+          {{ '/assets/images/family/community-group-1200.webp' | relative_url }} 1200w,
+          {{ '/assets/images/family/community-group-1400.webp' | relative_url }} 1400w,
+          {{ '/assets/images/family/community-group.webp' | relative_url }} 1800w
+        "
+        sizes="(max-width: 650px) 85vw, (max-width: 900px) 89vw, 530px"
         alt="Members of the Family of Saint Jerome gathered together"
         width="1800"
         height="1200"
@@ -33,9 +41,17 @@ show_subscribe: true
       <img
         class="family-hero__photo family-hero__photo--suitbert"
         src="{{ '/assets/images/family/pater-suitbertus-reading.webp' | relative_url }}"
+        srcset="
+          {{ '/assets/images/family/pater-suitbertus-reading-320.webp' | relative_url }} 320w,
+          {{ '/assets/images/family/pater-suitbertus-reading-640.webp' | relative_url }} 640w,
+          {{ '/assets/images/family/pater-suitbertus-reading-960.webp' | relative_url }} 960w,
+          {{ '/assets/images/family/pater-suitbertus-reading.webp' | relative_url }} 1280w
+        "
+        sizes="(max-width: 650px) 54vw, (max-width: 900px) 56vw, 335px"
         alt="Pater Suitbertus reading"
         width="1280"
         height="960"
+        fetchpriority="low"
       />
     </div>
   </div>
@@ -94,6 +110,14 @@ show_subscribe: true
     <div class="family-photo-pair">
       <img
         src="{{ '/assets/images/family/adoration.webp' | relative_url }}"
+        srcset="
+          {{ '/assets/images/family/adoration-400.webp' | relative_url }} 400w,
+          {{ '/assets/images/family/adoration-640.webp' | relative_url }} 640w,
+          {{ '/assets/images/family/adoration-960.webp' | relative_url }} 960w,
+          {{ '/assets/images/family/adoration-1200.webp' | relative_url }} 1200w,
+          {{ '/assets/images/family/adoration.webp' | relative_url }} 1800w
+        "
+        sizes="(max-width: 650px) calc(100vw - 32px), (max-width: 1152px) calc(50vw - 25px), 551px"
         alt="Priest and server kneeling in prayer before the altar"
         width="1800"
         height="1200"
@@ -101,6 +125,14 @@ show_subscribe: true
       />
       <img
         src="{{ '/assets/images/family/living-latin.webp' | relative_url }}"
+        srcset="
+          {{ '/assets/images/family/living-latin-400.webp' | relative_url }} 400w,
+          {{ '/assets/images/family/living-latin-640.webp' | relative_url }} 640w,
+          {{ '/assets/images/family/living-latin-960.webp' | relative_url }} 960w,
+          {{ '/assets/images/family/living-latin-1200.webp' | relative_url }} 1200w,
+          {{ '/assets/images/family/living-latin.webp' | relative_url }} 1800w
+        "
+        sizes="(max-width: 650px) calc(100vw - 32px), (max-width: 1152px) calc(50vw - 25px), 551px"
         alt="A participant leading an animated Latin lesson at the board"
         width="1800"
         height="1200"
@@ -163,6 +195,14 @@ show_subscribe: true
     <img
       class="family-wide-photo"
       src="{{ '/assets/images/family/family-conversation.webp' | relative_url }}"
+      srcset="
+        {{ '/assets/images/family/family-conversation-640.webp' | relative_url }} 640w,
+        {{ '/assets/images/family/family-conversation-960.webp' | relative_url }} 960w,
+        {{ '/assets/images/family/family-conversation-1200.webp' | relative_url }} 1200w,
+        {{ '/assets/images/family/family-conversation-1400.webp' | relative_url }} 1400w,
+        {{ '/assets/images/family/family-conversation.webp' | relative_url }} 1800w
+      "
+      sizes="(max-width: 1152px) calc(100vw - 32px), 1120px"
       alt="Family members of several generations talking together"
       width="1800"
       height="1200"
@@ -203,6 +243,14 @@ show_subscribe: true
     <img
       class="family-history-photo"
       src="{{ '/assets/images/family/family-history.webp' | relative_url }}"
+      srcset="
+        {{ '/assets/images/family/family-history-640.webp' | relative_url }} 640w,
+        {{ '/assets/images/family/family-history-960.webp' | relative_url }} 960w,
+        {{ '/assets/images/family/family-history-1200.webp' | relative_url }} 1200w,
+        {{ '/assets/images/family/family-history-1400.webp' | relative_url }} 1400w,
+        {{ '/assets/images/family/family-history.webp' | relative_url }} 1800w
+      "
+      sizes="(max-width: 900px) calc(100vw - 32px), 535px"
       alt="An earlier gathering of the Family of Saint Jerome"
       width="1800"
       height="1200"

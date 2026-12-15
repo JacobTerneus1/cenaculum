@@ -45,17 +45,31 @@ show_subscribe: true
       <img
         class="hero__photo hero__photo--main"
         src="{{ '/assets/images/home/friends-hero.webp' | relative_url }}"
+        srcset="
+          {{ '/assets/images/home/friends-hero-640.webp' | relative_url }} 640w,
+          {{ '/assets/images/home/friends-hero-960.webp' | relative_url }} 960w,
+          {{ '/assets/images/home/friends-hero-1200.webp' | relative_url }} 1200w,
+          {{ '/assets/images/home/friends-hero.webp' | relative_url }} 1400w
+        "
+        sizes="(max-width: 650px) 87vw, (max-width: 792px) 84vw, (max-width: 1050px) 669px, 500px"
         alt="Five Cenaculum friends sitting together and smiling"
-        width="1800"
-        height="1350"
+        width="1400"
+        height="1050"
         fetchpriority="high"
       />
       <img
         class="hero__photo hero__photo--accent"
         src="{{ '/assets/images/home/conversation-hero.webp' | relative_url }}"
+        srcset="
+          {{ '/assets/images/home/conversation-hero-400.webp' | relative_url }} 400w,
+          {{ '/assets/images/home/conversation-hero-640.webp' | relative_url }} 640w,
+          {{ '/assets/images/home/conversation-hero.webp' | relative_url }} 960w
+        "
+        sizes="(max-width: 650px) 55vw, (max-width: 792px) 52vw, (max-width: 1050px) 418px, 310px"
         alt="Friends laughing together outdoors at Cenaculum"
-        width="1800"
-        height="1200"
+        width="960"
+        height="640"
+        fetchpriority="low"
       />
     </div>
   </div>
@@ -82,6 +96,14 @@ show_subscribe: true
     <img
       class="feature-photo"
       src="{{ '/assets/images/home/group-at-church.webp' | relative_url }}"
+      srcset="
+        {{ '/assets/images/home/group-at-church-640.webp' | relative_url }} 640w,
+        {{ '/assets/images/home/group-at-church-960.webp' | relative_url }} 960w,
+        {{ '/assets/images/home/group-at-church-1200.webp' | relative_url }} 1200w,
+        {{ '/assets/images/home/group-at-church-1400.webp' | relative_url }} 1400w,
+        {{ '/assets/images/home/group-at-church.webp' | relative_url }} 1800w
+      "
+      sizes="(max-width: 900px) calc(100vw - 32px), 580px"
       alt="Cenaculum participants gathered on the church steps"
       width="1800"
       height="1350"
@@ -143,6 +165,14 @@ show_subscribe: true
     <img
       class="feature-photo"
       src="{{ '/assets/images/home/shared-table.webp' | relative_url }}"
+      srcset="
+        {{ '/assets/images/home/shared-table-640.webp' | relative_url }} 640w,
+        {{ '/assets/images/home/shared-table-960.webp' | relative_url }} 960w,
+        {{ '/assets/images/home/shared-table-1200.webp' | relative_url }} 1200w,
+        {{ '/assets/images/home/shared-table-1400.webp' | relative_url }} 1400w,
+        {{ '/assets/images/home/shared-table.webp' | relative_url }} 1800w
+      "
+      sizes="(max-width: 900px) calc(100vw - 32px), 580px"
       alt="Cenaculum participants enjoying a meal around a shared table"
       width="1800"
       height="1200"
@@ -194,6 +224,14 @@ show_subscribe: true
     <div class="photo-story photo-story--about" aria-label="Life at Cenaculum">
       <img
         src="{{ '/assets/images/home/coffee-conversation.webp' | relative_url }}"
+        srcset="
+          {{ '/assets/images/home/coffee-conversation-400.webp' | relative_url }} 400w,
+          {{ '/assets/images/home/coffee-conversation-640.webp' | relative_url }} 640w,
+          {{ '/assets/images/home/coffee-conversation-960.webp' | relative_url }} 960w,
+          {{ '/assets/images/home/coffee-conversation-1200.webp' | relative_url }} 1200w,
+          {{ '/assets/images/home/coffee-conversation.webp' | relative_url }} 1800w
+        "
+        sizes="(max-width: 650px) calc(100vw - 32px), (max-width: 900px) calc(50vw - 25px), 267px"
         alt="Three friends talking over coffee"
         width="1800"
         height="1441"
@@ -201,6 +239,14 @@ show_subscribe: true
       />
       <img
         src="{{ '/assets/images/home/latin-game.webp' | relative_url }}"
+        srcset="
+          {{ '/assets/images/home/latin-game-400.webp' | relative_url }} 400w,
+          {{ '/assets/images/home/latin-game-640.webp' | relative_url }} 640w,
+          {{ '/assets/images/home/latin-game-960.webp' | relative_url }} 960w,
+          {{ '/assets/images/home/latin-game-1200.webp' | relative_url }} 1200w,
+          {{ '/assets/images/home/latin-game.webp' | relative_url }} 1800w
+        "
+        sizes="(max-width: 650px) calc(100vw - 32px), (max-width: 900px) calc(50vw - 25px), 267px"
         alt="Two Cenaculum participants laughing during an activity at the board"
         width="1800"
         height="1200"
@@ -208,6 +254,14 @@ show_subscribe: true
       />
       <img
         src="{{ '/assets/images/home/volleyball.webp' | relative_url }}"
+        srcset="
+          {{ '/assets/images/home/volleyball-400.webp' | relative_url }} 400w,
+          {{ '/assets/images/home/volleyball-640.webp' | relative_url }} 640w,
+          {{ '/assets/images/home/volleyball-960.webp' | relative_url }} 960w,
+          {{ '/assets/images/home/volleyball-1200.webp' | relative_url }} 1200w,
+          {{ '/assets/images/home/volleyball.webp' | relative_url }} 1800w
+        "
+        sizes="(max-width: 650px) calc(100vw - 32px), (max-width: 900px) calc(50vw - 25px), 267px"
         alt="Cenaculum participants playing volleyball outdoors"
         width="1800"
         height="1200"
@@ -215,6 +269,14 @@ show_subscribe: true
       />
       <img
         src="{{ '/assets/images/home/card-game.webp' | relative_url }}"
+        srcset="
+          {{ '/assets/images/home/card-game-400.webp' | relative_url }} 400w,
+          {{ '/assets/images/home/card-game-640.webp' | relative_url }} 640w,
+          {{ '/assets/images/home/card-game-960.webp' | relative_url }} 960w,
+          {{ '/assets/images/home/card-game-1200.webp' | relative_url }} 1200w,
+          {{ '/assets/images/home/card-game.webp' | relative_url }} 1800w
+        "
+        sizes="(max-width: 650px) calc(100vw - 32px), (max-width: 900px) calc(50vw - 25px), 267px"
         alt="A Latin card game set out for a group to play"
         width="1800"
         height="1350"
@@ -468,6 +530,14 @@ show_subscribe: true
     <div class="photo-story photo-story--day" aria-label="A day at Cenaculum">
       <img
         src="{{ '/assets/images/home/chapel-liturgy.webp' | relative_url }}"
+        srcset="
+          {{ '/assets/images/home/chapel-liturgy-400.webp' | relative_url }} 400w,
+          {{ '/assets/images/home/chapel-liturgy-640.webp' | relative_url }} 640w,
+          {{ '/assets/images/home/chapel-liturgy-960.webp' | relative_url }} 960w,
+          {{ '/assets/images/home/chapel-liturgy-1200.webp' | relative_url }} 1200w,
+          {{ '/assets/images/home/chapel-liturgy.webp' | relative_url }} 1800w
+        "
+        sizes="(max-width: 650px) calc(100vw - 32px), (max-width: 900px) calc(33.333vw - 22.667px), 430px"
         alt="The morning liturgy in the retreat center chapel"
         width="1800"
         height="1350"
@@ -475,6 +545,14 @@ show_subscribe: true
       />
       <img
         src="{{ '/assets/images/home/conference-talk.webp' | relative_url }}"
+        srcset="
+          {{ '/assets/images/home/conference-talk-400.webp' | relative_url }} 400w,
+          {{ '/assets/images/home/conference-talk-640.webp' | relative_url }} 640w,
+          {{ '/assets/images/home/conference-talk-960.webp' | relative_url }} 960w,
+          {{ '/assets/images/home/conference-talk-1200.webp' | relative_url }} 1200w,
+          {{ '/assets/images/home/conference-talk.webp' | relative_url }} 1800w
+        "
+        sizes="(max-width: 650px) calc(100vw - 32px), (max-width: 900px) calc(33.333vw - 22.667px), 430px"
         alt="A conference talk presented in Latin"
         width="1800"
         height="1350"
@@ -482,6 +560,14 @@ show_subscribe: true
       />
       <img
         src="{{ '/assets/images/home/latin-discussion.webp' | relative_url }}"
+        srcset="
+          {{ '/assets/images/home/latin-discussion-400.webp' | relative_url }} 400w,
+          {{ '/assets/images/home/latin-discussion-640.webp' | relative_url }} 640w,
+          {{ '/assets/images/home/latin-discussion-960.webp' | relative_url }} 960w,
+          {{ '/assets/images/home/latin-discussion-1200.webp' | relative_url }} 1200w,
+          {{ '/assets/images/home/latin-discussion.webp' | relative_url }} 1800w
+        "
+        sizes="(max-width: 650px) calc(100vw - 32px), (max-width: 900px) calc(33.333vw - 22.667px), 430px"
         alt="Participants listening and responding during a Latin discussion"
         width="1800"
         height="1350"
@@ -489,6 +575,14 @@ show_subscribe: true
       />
       <img
         src="{{ '/assets/images/home/sacred-music.webp' | relative_url }}"
+        srcset="
+          {{ '/assets/images/home/sacred-music-400.webp' | relative_url }} 400w,
+          {{ '/assets/images/home/sacred-music-640.webp' | relative_url }} 640w,
+          {{ '/assets/images/home/sacred-music-960.webp' | relative_url }} 960w,
+          {{ '/assets/images/home/sacred-music-1200.webp' | relative_url }} 1200w,
+          {{ '/assets/images/home/sacred-music.webp' | relative_url }} 1800w
+        "
+        sizes="(max-width: 650px) calc(100vw - 32px), (max-width: 900px) calc(33.333vw - 22.667px), 430px"
         alt="Participants singing sacred music together"
         width="1800"
         height="1350"
@@ -496,6 +590,14 @@ show_subscribe: true
       />
       <img
         src="{{ '/assets/images/home/evening-walk.webp' | relative_url }}"
+        srcset="
+          {{ '/assets/images/home/evening-walk-400.webp' | relative_url }} 400w,
+          {{ '/assets/images/home/evening-walk-640.webp' | relative_url }} 640w,
+          {{ '/assets/images/home/evening-walk-960.webp' | relative_url }} 960w,
+          {{ '/assets/images/home/evening-walk-1200.webp' | relative_url }} 1200w,
+          {{ '/assets/images/home/evening-walk.webp' | relative_url }} 1728w
+        "
+        sizes="(max-width: 650px) calc(100vw - 32px), (max-width: 900px) calc(33.333vw - 22.667px), 430px"
         alt="Cenaculum participants walking together across the grounds"
         width="1728"
         height="1152"
@@ -550,6 +652,14 @@ show_subscribe: true
     <img
       class="feature-photo"
       src="{{ '/assets/images/home/friendship.webp' | relative_url }}"
+      srcset="
+        {{ '/assets/images/home/friendship-640.webp' | relative_url }} 640w,
+        {{ '/assets/images/home/friendship-960.webp' | relative_url }} 960w,
+        {{ '/assets/images/home/friendship-1200.webp' | relative_url }} 1200w,
+        {{ '/assets/images/home/friendship-1400.webp' | relative_url }} 1400w,
+        {{ '/assets/images/home/friendship.webp' | relative_url }} 1800w
+      "
+      sizes="(max-width: 900px) calc(100vw - 32px), 580px"
       alt="Friends from the Family of Saint Jerome sharing a laugh"
       width="1800"
       height="1200"
@@ -579,6 +689,13 @@ show_subscribe: true
     <div class="photo-story photo-story--past" aria-label="Cenaculum through the years">
       <img
         src="{{ '/assets/images/home/music-night.webp' | relative_url }}"
+        srcset="
+          {{ '/assets/images/home/music-night-320.webp' | relative_url }} 320w,
+          {{ '/assets/images/home/music-night-640.webp' | relative_url }} 640w,
+          {{ '/assets/images/home/music-night-960.webp' | relative_url }} 960w,
+          {{ '/assets/images/home/music-night.webp' | relative_url }} 1200w
+        "
+        sizes="(max-width: 650px) calc(100vw - 32px), 185px"
         alt="A priest playing guitar during evening recreation"
         width="1200"
         height="1800"
@@ -586,6 +703,14 @@ show_subscribe: true
       />
       <img
         src="{{ '/assets/images/home/craft-table.webp' | relative_url }}"
+        srcset="
+          {{ '/assets/images/home/craft-table-400.webp' | relative_url }} 400w,
+          {{ '/assets/images/home/craft-table-640.webp' | relative_url }} 640w,
+          {{ '/assets/images/home/craft-table-960.webp' | relative_url }} 960w,
+          {{ '/assets/images/home/craft-table-1200.webp' | relative_url }} 1200w,
+          {{ '/assets/images/home/craft-table.webp' | relative_url }} 1800w
+        "
+        sizes="(max-width: 650px) calc(100vw - 32px), 293px"
         alt="Friends gathered around a table for a hands-on activity"
         width="1800"
         height="1200"
@@ -593,6 +718,14 @@ show_subscribe: true
       />
       <img
         src="{{ '/assets/images/home/group-performance.webp' | relative_url }}"
+        srcset="
+          {{ '/assets/images/home/group-performance-400.webp' | relative_url }} 400w,
+          {{ '/assets/images/home/group-performance-640.webp' | relative_url }} 640w,
+          {{ '/assets/images/home/group-performance-960.webp' | relative_url }} 960w,
+          {{ '/assets/images/home/group-performance-1200.webp' | relative_url }} 1200w,
+          {{ '/assets/images/home/group-performance.webp' | relative_url }} 1800w
+        "
+        sizes="(max-width: 650px) calc(100vw - 32px), 293px"
         alt="A group performing together at the Cenaculum talent show"
         width="1800"
         height="1200"
@@ -600,6 +733,14 @@ show_subscribe: true
       />
       <img
         src="{{ '/assets/images/home/new-friends.webp' | relative_url }}"
+        srcset="
+          {{ '/assets/images/home/new-friends-400.webp' | relative_url }} 400w,
+          {{ '/assets/images/home/new-friends-640.webp' | relative_url }} 640w,
+          {{ '/assets/images/home/new-friends-960.webp' | relative_url }} 960w,
+          {{ '/assets/images/home/new-friends-1200.webp' | relative_url }} 1200w,
+          {{ '/assets/images/home/new-friends.webp' | relative_url }} 1800w
+        "
+        sizes="(max-width: 650px) calc(100vw - 32px), 293px"
         alt="A group of new friends together at Cenaculum"
         width="1800"
         height="1200"
@@ -610,6 +751,11 @@ show_subscribe: true
     <div class="photo-story photo-story--past-groups" aria-label="Past Cenaculum groups">
       <img
         src="{{ '/assets/images/home/past-years-group-trees.webp' | relative_url }}"
+        srcset="
+          {{ '/assets/images/home/past-years-group-trees-400.webp' | relative_url }} 400w,
+          {{ '/assets/images/home/past-years-group-trees.webp' | relative_url }} 640w
+        "
+        sizes="(max-width: 650px) calc(100vw - 32px), (max-width: 1152px) calc(50vw - 25px), 551px"
         alt="A past Cenaculum group gathered beneath the trees"
         width="640"
         height="330"
@@ -617,6 +763,11 @@ show_subscribe: true
       />
       <img
         src="{{ '/assets/images/home/past-years-group-house.webp' | relative_url }}"
+        srcset="
+          {{ '/assets/images/home/past-years-group-house-400.webp' | relative_url }} 400w,
+          {{ '/assets/images/home/past-years-group-house.webp' | relative_url }} 640w
+        "
+        sizes="(max-width: 650px) calc(100vw - 32px), (max-width: 1152px) calc(50vw - 25px), 551px"
         alt="A past Cenaculum group gathered in front of a historic house"
         width="640"
         height="372"
@@ -624,6 +775,11 @@ show_subscribe: true
       />
       <img
         src="{{ '/assets/images/home/past-years-group-church.webp' | relative_url }}"
+        srcset="
+          {{ '/assets/images/home/past-years-group-church-400.webp' | relative_url }} 400w,
+          {{ '/assets/images/home/past-years-group-church.webp' | relative_url }} 640w
+        "
+        sizes="(max-width: 650px) calc(100vw - 32px), (max-width: 1152px) calc(50vw - 25px), 551px"
         alt="A past Cenaculum group outside a church"
         width="640"
         height="428"
@@ -631,6 +787,11 @@ show_subscribe: true
       />
       <img
         src="{{ '/assets/images/home/past-years-group-steps.webp' | relative_url }}"
+        srcset="
+          {{ '/assets/images/home/past-years-group-steps-400.webp' | relative_url }} 400w,
+          {{ '/assets/images/home/past-years-group-steps.webp' | relative_url }} 640w
+        "
+        sizes="(max-width: 650px) calc(100vw - 32px), (max-width: 1152px) calc(50vw - 25px), 551px"
         alt="A past Cenaculum group gathered on church steps"
         width="640"
         height="424"
@@ -882,6 +1043,13 @@ show_subscribe: true
         <img
           class="feature-photo"
           src="{{ '/assets/images/home/retreat-center.webp' | relative_url }}"
+          srcset="
+            {{ '/assets/images/home/retreat-center-640.webp' | relative_url }} 640w,
+            {{ '/assets/images/home/retreat-center-960.webp' | relative_url }} 960w,
+            {{ '/assets/images/home/retreat-center-1200.webp' | relative_url }} 1200w,
+            {{ '/assets/images/home/retreat-center.webp' | relative_url }} 1536w
+          "
+          sizes="(max-width: 900px) calc(100vw - 32px), 539px"
           alt="Aerial view of the retreat center and its green grounds"
           width="1536"
           height="1150"
@@ -890,6 +1058,14 @@ show_subscribe: true
         <img
           class="feature-photo"
           src="{{ '/assets/images/home/sunset-grounds.webp' | relative_url }}"
+          srcset="
+            {{ '/assets/images/home/sunset-grounds-640.webp' | relative_url }} 640w,
+            {{ '/assets/images/home/sunset-grounds-960.webp' | relative_url }} 960w,
+            {{ '/assets/images/home/sunset-grounds-1200.webp' | relative_url }} 1200w,
+            {{ '/assets/images/home/sunset-grounds-1400.webp' | relative_url }} 1400w,
+            {{ '/assets/images/home/sunset-grounds.webp' | relative_url }} 1800w
+          "
+          sizes="(max-width: 900px) calc(100vw - 32px), 539px"
           alt="A vivid sunset over the retreat center grounds"
           width="1800"
           height="1350"
