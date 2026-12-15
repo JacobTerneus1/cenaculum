@@ -56,9 +56,42 @@
           <h2>Nomen da</h2>
           <p class="lede">Nuntios nostros per epistulas electronicas accipe</p>
         </div>
-        <div class="subscribe-form">
-          <script async src="https://eomail5.com/form/061fbde4-f810-11f1-8942-0d538cdee1da.js" data-form="061fbde4-f810-11f1-8942-0d538cdee1da"></script>
-        </div>
+        <div class="subscribe-form" data-subscribe-form></div>
+        <script>
+          (() => {
+            const formContainer = document.querySelector("[data-subscribe-form]");
+
+            const loadForm = () => {
+              if (formContainer.dataset.loaded === "true") return;
+
+              formContainer.dataset.loaded = "true";
+
+              const script = document.createElement("script");
+              script.src =
+                "https://eomail5.com/form/061fbde4-f810-11f1-8942-0d538cdee1da.js";
+              script.dataset.form = "061fbde4-f810-11f1-8942-0d538cdee1da";
+              script.async = true;
+              formContainer.appendChild(script);
+            };
+
+            if (!("IntersectionObserver" in window)) {
+              loadForm();
+              return;
+            }
+
+            const observer = new IntersectionObserver(
+              (entries) => {
+                if (!entries.some((entry) => entry.isIntersecting)) return;
+
+                observer.disconnect();
+                loadForm();
+              },
+              { rootMargin: "300px 0px" },
+            );
+
+            observer.observe(formContainer);
+          })();
+        </script>
       </div>
     </section>
     {% endif %}
