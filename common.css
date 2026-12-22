@@ -360,6 +360,39 @@ h3 {
   margin: 22px 0 0;
 }
 
+.cenaculum-banner {
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+}
+
+.cenaculum-banner .container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px;
+}
+
+.cenaculum-banner__copy {
+  max-width: 620px;
+}
+
+.cenaculum-banner h2 {
+  margin-bottom: 10px;
+  font-size: clamp(1.8rem, 4vw, 2.8rem);
+}
+
+.cenaculum-banner .event-date {
+  margin-bottom: 12px;
+}
+
+.cenaculum-banner__actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
 .event-spotlight__photos {
   display: flex;
   align-items: center;
@@ -892,6 +925,15 @@ h3 {
 
   .event-spotlight__photos {
     justify-content: center;
+  }
+
+  .cenaculum-banner .container {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .cenaculum-banner__actions {
+    justify-content: flex-start;
   }
 
   .event-spotlight__photo--main {

@@ -49,6 +49,10 @@
 
     <main>{{ content }}</main>
 
+    {% if page.show_cenaculum_banner %}
+    {% include cenaculum-banner.html %}
+    {% endif %}
+
     {% if page.show_subscribe %}
     <section id="subscribe" class="section section--soft subscribe-section">
       <div class="container">
