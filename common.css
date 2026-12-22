@@ -831,7 +831,10 @@ h3 {
   }
 
   .hero__photos {
-    min-height: clamp(390px, 72vw, 520px);
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    min-height: 0;
   }
 
   .hero__photo {
@@ -840,15 +843,21 @@ h3 {
   }
 
   .hero__photo--main {
-    top: 0;
-    left: 0;
-    width: 92%;
+    position: relative;
+    top: auto;
+    left: auto;
+    align-self: flex-start;
+    width: 82%;
     height: auto;
   }
 
   .hero__photo--accent {
-    right: -2%;
-    width: 58%;
+    position: relative;
+    top: auto;
+    right: auto;
+    bottom: auto;
+    align-self: flex-end;
+    width: 82%;
     height: auto;
   }
 
