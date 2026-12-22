@@ -75,53 +75,26 @@ show_subscribe: true
   </div>
 </section>
 
-<section id="future" class="section section--soft">
-  <div class="container future-layout">
-    <div>
-      <div data-lang="eng">
-        <div class="card center">
+<section id="register" class="section section--soft">
+  <div class="container event-spotlight">
+    <div class="event-spotlight__content">
+      <div id="future">
+        <div data-lang="eng">
           <h2>Cenaculum 2027</h2>
-          <p class="lede">June 14-19, 2027</p>
-          <p>In Burlington, WI</p>
+          <p class="event-date">June 14-19, 2027</p>
+          <p class="event-location">In Burlington, WI</p>
+        </div>
+
+        <div data-lang="lat" hidden>
+          <h2>Cenaculum 2027</h2>
+          <p class="event-date">diebus XIV-XIX Iunii MMXXVII.</p>
         </div>
       </div>
 
-      <div data-lang="lat" hidden>
-        <div class="card center">
-          <h2>Cenaculum 2027</h2>
-          <p class="lede">diebus XIV-XIX Iunii MMXXVII.</p>
-        </div>
-      </div>
-    </div>
-    <img
-      class="feature-photo"
-      src="{{ '/assets/images/home/group-at-church.webp' | relative_url }}"
-      srcset="
-        {{ '/assets/images/home/group-at-church-640.webp' | relative_url }} 640w,
-        {{ '/assets/images/home/group-at-church-960.webp' | relative_url }} 960w,
-        {{ '/assets/images/home/group-at-church-1200.webp' | relative_url }} 1200w,
-        {{ '/assets/images/home/group-at-church-1400.webp' | relative_url }} 1400w,
-        {{ '/assets/images/home/group-at-church.webp' | relative_url }} 1800w
-      "
-      sizes="(max-width: 900px) calc(100vw - 32px), 580px"
-      alt="Cenaculum participants gathered on the church steps"
-      width="1800"
-      height="1350"
-      loading="lazy"
-    />
-  </div>
-</section>
-
-<section id="register" class="section">
-  <div class="container feature-with-photo">
-    <div>
-      <div data-lang="eng">
-        <div class="section__header">
+      <div class="event-registration">
+        <div data-lang="eng">
           <div class="eyebrow">Register</div>
-          <h2>Ready to join us?</h2>
-        </div>
-
-        <div class="card registration-card">
+          <h3>Ready to join us?</h3>
           <p>Registration for Cenaculum 2027 is now open.</p>
           <a
             class="button registration-cta"
@@ -130,21 +103,16 @@ show_subscribe: true
             rel="noopener"
             >Sign Up Here <span aria-hidden="true">→</span></a
           >
-          <p>
+          <p class="event-registration__note">
             Or, if you aren't ready to register,
             <a href="#subscribe">subscribe to our email list</a> to make sure
             you get all the updates.
           </p>
         </div>
-      </div>
 
-      <div data-lang="lat" hidden>
-        <div class="section__header">
+        <div data-lang="lat" hidden>
           <div class="eyebrow">Inscriptio</div>
-          <h2>Paratus esne nobis interesse?</h2>
-        </div>
-
-        <div class="card registration-card">
+          <h3>Paratus esne nobis interesse?</h3>
           <p>Inscriptio ad Cenaculum 2027 nunc aperta est.</p>
           <a
             class="button registration-cta"
@@ -153,7 +121,7 @@ show_subscribe: true
             rel="noopener"
             >Inscriptionem Da <span aria-hidden="true">→</span></a
           >
-          <p>
+          <p class="event-registration__note">
             Sin nondum paratus es inscriptionem dare,
             <a href="#subscribe"
               >nomen tuum indici epistularum electronicarum adde</a
@@ -162,22 +130,25 @@ show_subscribe: true
         </div>
       </div>
     </div>
-    <img
-      class="feature-photo"
-      src="{{ '/assets/images/home/shared-table.webp' | relative_url }}"
-      srcset="
-        {{ '/assets/images/home/shared-table-640.webp' | relative_url }} 640w,
-        {{ '/assets/images/home/shared-table-960.webp' | relative_url }} 960w,
-        {{ '/assets/images/home/shared-table-1200.webp' | relative_url }} 1200w,
-        {{ '/assets/images/home/shared-table-1400.webp' | relative_url }} 1400w,
-        {{ '/assets/images/home/shared-table.webp' | relative_url }} 1800w
-      "
-      sizes="(max-width: 900px) calc(100vw - 32px), 580px"
-      alt="Cenaculum participants enjoying a meal around a shared table"
-      width="1800"
-      height="1200"
-      loading="lazy"
-    />
+
+    <div class="event-spotlight__photos" aria-label="Cenaculum participants gathered on the church steps">
+      <img
+        class="event-spotlight__photo event-spotlight__photo--main"
+        src="{{ '/assets/images/home/group-at-church.webp' | relative_url }}"
+        srcset="
+          {{ '/assets/images/home/group-at-church-640.webp' | relative_url }} 640w,
+          {{ '/assets/images/home/group-at-church-960.webp' | relative_url }} 960w,
+          {{ '/assets/images/home/group-at-church-1200.webp' | relative_url }} 1200w,
+          {{ '/assets/images/home/group-at-church-1400.webp' | relative_url }} 1400w,
+          {{ '/assets/images/home/group-at-church.webp' | relative_url }} 1800w
+        "
+        sizes="(max-width: 900px) calc(100vw - 32px), 55vw"
+        alt="Cenaculum participants gathered on the church steps"
+        width="1800"
+        height="1350"
+        loading="lazy"
+      />
+    </div>
   </div>
 </section>
 
@@ -804,6 +775,20 @@ show_subscribe: true
         alt="A past Cenaculum group gathered on church steps"
         width="640"
         height="424"
+        loading="lazy"
+      />
+      <img
+        src="{{ '/assets/images/home/shared-table.webp' | relative_url }}"
+        srcset="
+          {{ '/assets/images/home/shared-table-640.webp' | relative_url }} 640w,
+          {{ '/assets/images/home/shared-table-960.webp' | relative_url }} 960w,
+          {{ '/assets/images/home/shared-table-1200.webp' | relative_url }} 1200w,
+          {{ '/assets/images/home/shared-table.webp' | relative_url }} 1800w
+        "
+        sizes="(max-width: 650px) calc(100vw - 32px), (max-width: 1152px) calc(33.333vw - 22px), 360px"
+        alt="Cenaculum participants enjoying a meal around a shared table"
+        width="1800"
+        height="1200"
         loading="lazy"
       />
     </div>

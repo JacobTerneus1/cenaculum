@@ -319,15 +319,62 @@ h3 {
   gap: clamp(34px, 6vw, 72px);
 }
 
-.future-layout {
+.event-spotlight {
   display: grid;
-  grid-template-columns: minmax(0, 0.9fr) minmax(420px, 1.1fr);
+  grid-template-columns: minmax(0, 1.05fr) minmax(360px, 0.95fr);
   align-items: center;
-  gap: clamp(28px, 5vw, 56px);
+  gap: clamp(32px, 5vw, 64px);
 }
 
-.future-layout .feature-photo {
-  height: 360px;
+.event-spotlight__content {
+  max-width: 500px;
+}
+
+.event-date {
+  margin: 0;
+  color: var(--muted);
+  font-size: clamp(1.35rem, 2.5vw, 1.8rem);
+  line-height: 1.25;
+}
+
+.event-location {
+  margin: 12px 0 0;
+}
+
+.event-registration {
+  margin-top: 42px;
+  padding-top: 30px;
+  border-top: 1px solid var(--border);
+}
+
+.event-registration h3 {
+  margin-bottom: 12px;
+}
+
+.event-registration .registration-cta {
+  margin-top: 4px;
+}
+
+.event-registration__note {
+  max-width: 440px;
+  margin: 22px 0 0;
+}
+
+.event-spotlight__photos {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+}
+
+.event-spotlight__photo {
+  object-fit: cover;
+  border-radius: 30px;
+  box-shadow: 0 20px 50px rgba(54, 37, 24, 0.18);
+}
+
+.event-spotlight__photo--main {
+  width: 100%;
+  height: clamp(340px, 34vw, 440px);
 }
 
 .feature-with-photo--reverse > .feature-photo {
@@ -409,14 +456,15 @@ h3 {
 }
 
 .photo-story--past-groups {
-  grid-template-columns: repeat(2, 1fr);
+  grid-template-columns: repeat(3, 1fr);
   align-items: center;
   margin-top: 18px;
   margin-bottom: 0;
 }
 
 .photo-story.photo-story--past-groups img {
-  height: auto;
+  height: clamp(200px, 19vw, 240px);
+  object-fit: cover;
 }
 
 .location-photos {
@@ -703,7 +751,7 @@ h3 {
   }
 
   .hero,
-  .future-layout,
+  .event-spotlight,
   .feature-with-photo,
   .family-hero,
   .family-history-layout,
@@ -825,9 +873,21 @@ h3 {
     height: 300px;
   }
 
-  .future-layout .feature-photo,
+  .photo-story.photo-story--past-groups img {
+    height: 260px;
+  }
+
   .location-photos .feature-photo {
     height: 260px;
+  }
+
+  .event-spotlight__photos {
+    justify-content: center;
+  }
+
+  .event-spotlight__photo--main {
+    width: min(80%, 520px);
+    height: clamp(260px, 50vw, 360px);
   }
 
   .family-photo-pair {
