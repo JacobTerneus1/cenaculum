@@ -792,6 +792,18 @@ show_cenaculum_banner: true
         height="1200"
         loading="lazy"
       />
+      <img
+        src="{{ '/assets/images/home/past-years-group-chapel.webp' | relative_url }}"
+        srcset="
+          {{ '/assets/images/home/past-years-group-chapel-400.webp' | relative_url }} 400w,
+          {{ '/assets/images/home/past-years-group-chapel.webp' | relative_url }} 640w
+        "
+        sizes="(max-width: 650px) calc(100vw - 32px), (max-width: 1152px) calc(50vw - 25px), 551px"
+        alt="A past Cenaculum group gathered outside a chapel"
+        width="640"
+        height="427"
+        loading="lazy"
+      />
     </div>
   </div>
 </section>
